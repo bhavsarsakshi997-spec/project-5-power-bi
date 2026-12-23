@@ -92,7 +92,8 @@ flowchart LR
 
 ### 🔵 1. Executive Overview
 
-![Executive Overview](images/01_executive_overview.png)
+<img width="1361" height="701" alt="Screenshot 2026-12-23 100409" src="https://github.com/user-attachments/assets/0a2a710c-403a-4e04-ad8c-68e54056d390" />
+
 
 **Purpose:** A one-screen health check for leadership.
 
@@ -131,7 +132,8 @@ flowchart LR
 
 ### 🟢 2. Regional Performance
 
-![Regional Performance](images/02_regional_performance.png)
+<img width="1307" height="713" alt="Screenshot 2026-12-23 100424" src="https://github.com/user-attachments/assets/171bdadb-0153-4d22-bab7-3b90a8a8d8ef" />
+
 
 **Purpose:** Compare performance from Region → Zone → State → City.
 
@@ -171,7 +173,8 @@ flowchart LR
 
 ### 🟣 3. Product Analytics
 
-![Product Analytics](images/03_product_analytics.png)
+<img width="1313" height="711" alt="Screenshot 2026-12-23 100438" src="https://github.com/user-attachments/assets/ea7fde86-0bcf-40cf-a014-2379327ef9fc" />
+
 
 **Purpose:** Find the products that grow revenue and protect margin, using the Category → Sub Category → Product hierarchy.
 
@@ -209,7 +212,8 @@ flowchart LR
 
 ### 🟠 4. Dealer Performance
 
-![Dealer Performance](images/04_dealer_performance.png)
+<img width="1307" height="697" alt="Screenshot 2026-12-23 100456" src="https://github.com/user-attachments/assets/f44fb078-a3d8-4ae2-bd8b-463bf545874e" />
+
 
 **Purpose:** Track dealer revenue, activity and satisfaction across India.
 
@@ -247,7 +251,8 @@ flowchart LR
 
 ### 🔴 5. Trends & Forecasting
 
-![Trends and Forecasting](images/05_trends_forecasting.png)
+<img width="1303" height="753" alt="Screenshot 2026-12-23 100511" src="https://github.com/user-attachments/assets/1dbe6aff-e326-4446-b755-d816afa19a7d" />
+
 
 **Purpose:** Study growth over time and look six months ahead.
 
@@ -289,19 +294,18 @@ A manager wants to know why Primers is behind target:
 
 ## 🗂️ Data Model
 
-![Data Model](images/06_data_model.png)
+<img width="1352" height="677" alt="image" src="https://github.com/user-attachments/assets/f173e1a0-be1b-485a-b2eb-ca9fc154bf62" />
+
 
 The data model connects the tables so that one filter updates every related visual.
 
 ## 📄 Dataset
 
-![CSV Preview](images/07_csv_preview.png)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4a5e374f-0d73-4b5f-ae10-8e54886f8d74" />
+
 
 The source data is in CSV format and is loaded into Power BI for cleaning and analysis.
 
-## 🧮 Extra Screenshot
-
-![Extra Screenshot](images/08_extra.png)
 
 ## 📐 KPI Definitions
 
@@ -347,6 +351,6 @@ The source data is in CSV format and is loaded into Power BI for cleaning and an
 
 ### ⭐ If you like this project, give it a star!
 
-**Made by:** *Your Name* • [LinkedIn](#) • [GitHub](#)
+**Made by:** *Bhavsar Sakshi*
 
 </div>
